@@ -1,0 +1,12 @@
+# === Python / Jupyter キャッシュ ===
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+
+# === 仮想環境 ===
+.venv/
+
+# === ツール実行時の自動生成ファイル ===
+sample/*.mp3
+sample/*.txt
